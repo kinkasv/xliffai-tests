@@ -1,0 +1,22 @@
+{
+  "name": "xliffai-tests",
+  "version": "1.0.0",
+  "private": true,
+  "description": "End-to-end and API test suite for xliffai.com (XLIFF AI Translator) built with Playwright + TypeScript using the Page Object Model and custom fixtures.",
+  "author": "Karolina Svidzinska",
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "scripts": {
+    "test": "playwright test",
+    "test:public": "playwright test --project=public",
+    "test:app": "playwright test --project=app",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "auth:save": "playwright codegen --channel=chrome --save-storage=.auth/user.json https://xliffai.com/login",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11"
+  }
+}
